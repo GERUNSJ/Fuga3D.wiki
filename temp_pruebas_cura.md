@@ -1,0 +1,1 @@
+Esta página es temporal para llevar registro de pruebas con Cura. No lo hago como Issue porque aquí puedo ir guardando parcialmente.
