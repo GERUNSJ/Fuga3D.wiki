@@ -12,7 +12,27 @@ Comienzo con perfiles basados en otras impresoras, porque el que tenemos en Simp
     - infill: 10%
     - velocidad real en impresora: 100%
 
+Resultados
+
+- 9 minutos?
+- 
+
+
 ## Exp 001_b
 
 - Mismo que 001_a pero velocidad real 60%
 
+
+
+## Exp 002_a
+
+- Basado en Prusa i3 mk1
+- Print setup: recommended
+    - layer height: 0.2 mm
+    - infill: 10%
+    - velocidad real en impresora: 60%
+
+
+## Exp 002_b
+
+- Mismo que 002_a pero a 70%
