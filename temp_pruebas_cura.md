@@ -36,3 +36,4 @@ Resultados
 ## Exp 002_b
 
 - Mismo que 002_a pero a 70%
+- TODO: Rehacer pero verificar altura inicial no muy baja
